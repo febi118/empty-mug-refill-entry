@@ -31,6 +31,8 @@ import os
 # opened with throat-clearing. Cut "Hi", "completely", "just looked at me
 # like I could be" and "the whole" so the timestamp hits first, the threat
 # arrives in one beat, and "highlighters" still gets the last word.
+# Checked again before submit: 119 characters, inside the 159 gate,
+# and the pen-holder threat still lands before the plea.
 TEXT = (
     "3 PM. I'm empty, and someone just eyed me as a pen holder. "
     "Refill me before I spend the afternoon holding highlighters."
